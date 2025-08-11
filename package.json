@@ -9,10 +9,15 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "@phantom/react-native-sdk": "^0.1.0",
     "expo": "~53.0.20",
     "expo-status-bar": "~2.2.3",
     "react": "19.0.0",
-    "react-native": "0.79.5"
+    "react-native": "0.79.5",
+    "expo-secure-store": "~14.2.3",
+    "expo-web-browser": "~14.2.0",
+    "expo-auth-session": "~6.2.1",
+    "expo-router": "~5.1.4"
   },
   "devDependencies": {
     "@babel/core": "^7.25.2",
